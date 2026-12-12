@@ -13,14 +13,14 @@
 	},
 	"devDependencies": {
 		"@pajecawav/prettier-config": "^1.0.2",
-		"@rsbuild/core": "^2.2.13",
+		"@rsbuild/core": "^2.3.10",
 		"@rsbuild/plugin-babel": "^2.1.0",
 		"@rsbuild/plugin-solid": "^1.2.2",
-		"@types/chrome": "^0.3.5",
-		"prettier": "^3.9.10",
-		"solid-js": "^1.9.17",
+		"@types/chrome": "^0.3.10",
+		"prettier": "^3.10.2",
+		"solid-js": "^1.9.20",
 		"typescript": "^7.0.2",
-		"web-ext": "^10.8.0"
+		"web-ext": "^10.10.0"
 	},
-	"packageManager": "pnpm@12.14.0"
+	"packageManager": "pnpm@12.29.0"
 }
